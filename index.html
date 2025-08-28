@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Yellowtail&display=swap" rel="stylesheet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD SAKILAH</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body style="background-image: url(https://images.unsplash.com/photo-1656919379974-c297834c96fc?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);" class="flex justify-center h-screen items-center">
+    <div class="bg-white border px-10 py-8 border-4 border-pink-300 shadow-lg shadow-pink-400 rounded-xl text-center animate__animated animate__backInDown m-8" id="kartu">
+        <h1 class="text-3xl font-semibold">HAPPY BRITHDAY</h1>
+        <h1 class="text-3xl text-pink-500 font-bold animate__animated animate__pulse animate__infinite">SAKILAH</h1>
+        <button class="p-2 bg-pink-500 text-white rounded mt-5 hover:bg-pink-700 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="ubahKartu()">click di sini dong
+        </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script>
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: {y: 0.6 },
+      });
+      let kartu = document.getElementById("kartu");
+      function ubahKartu() {
+        kartu.innerHTML = `    <h1 class="font-semibold text-wrap animate__animated animate__zoomIn">
+      happy brithday suy semoga makin tua makin happy kurang kurangin mikirin hal yang bikin ucing, semoga makin lancar juga rezekinya biar bisa di jajanin terus hehe :)
+      </h1>
+      <h2 class="mt-3 animate__animated animate__fadeIn">- by: Rizki Arohman Maulana -</h2>
+      <button class="p-2 bg-pink-500 text-white rounded mt-5 hover:bg-pink-700 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="refresh()"> TUTUP
+        </button>
+      `;
+      }
+      
+      function refresh() {
+        location.reload ();
+      }
+    </script>
+</body>
+</html>
